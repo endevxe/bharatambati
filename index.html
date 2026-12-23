@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bharat Ambati</title>
+<meta name="claude:search" content="A simple dark personal website and online resume for a physics student. It lists research, education and skills in one scrolling column on a black background with a single blue accent. Also called a portfolio page or personal homepage.">
+<meta name="description" content="Bharat Ambati, physics student at UC Santa Barbara. Research, education and skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--panel:#0c0c0e;--line:#26262b;--ink:#e7e9ee;--dim:#9aa3b2;--acc:#6aa8ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+main{max-width:760px;margin:0 auto;padding:0 20px 64px}
+header{padding:72px 0 40px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+h1{font-size:clamp(36px,7vw,52px);line-height:1.05;margin:0 0 12px;font-weight:800;letter-spacing:-.02em}
+.lead{color:var(--dim);font-size:18px;margin:0 0 20px;max-width:34em}
+.email{margin:16px 0 0;color:var(--dim);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--panel)}
+.links a:hover{border-color:var(--acc);text-decoration:none}
+svg.orbit{width:150px;height:150px}
+section{padding:40px 0 8px}
+h2{font-size:14px;font-weight:700;color:var(--acc);margin:0 0 18px}
+.item{padding:0 0 22px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+h3{font-size:17px;margin:0;font-weight:700}
+.when{color:var(--dim);font-size:14px;white-space:nowrap}
+.sub{color:var(--dim);margin:2px 0 6px}
+ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{margin:0;padding:6px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+footer{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+@media(max-width:560px){header{grid-template-columns:1fr;padding-top:48px}svg.orbit{display:none}}
+@media(prefers-reduced-motion:no-preference){.dot{animation:spin 14s linear infinite;transform-origin:75px 75px}.dot2{animation-duration:22s;animation-direction:reverse}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <h1>Bharat Ambati</h1>
+    <p class="lead">Double major in math and physics.</p>
+    <nav class="links">
+      <a href="https://github.com/endevxe">GitHub</a>
+      <a href="https://www.linkedin.com/in/bharat-ambati-013a40282/">LinkedIn</a>
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+    </nav>
+    <p class="email">bharatambati [at] ucsb [dot] edu</p>
+  </div>
+  <svg class="orbit" viewBox="0 0 150 150" aria-hidden="true">
+    <circle cx="75" cy="75" r="60" fill="none" stroke="#232835"/>
+    <ellipse cx="75" cy="75" rx="60" ry="24" fill="none" stroke="#232835" transform="rotate(-30 75 75)"/>
+    <circle cx="75" cy="75" r="7" fill="#6aa8ff"/>
+    <g class="dot"><circle cx="135" cy="75" r="4" fill="#e7e9ee"/></g>
+    <g class="dot dot2"><circle cx="75" cy="15" r="3" fill="#6aa8ff"/></g>
+  </svg>
+</header>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="item">
+    <div class="row"><h3>Research Assistant, Incandela Lab</h3><span class="when">UC Santa Barbara</span></div>
+    <p class="sub">Department of Physics</p>
+    <ul>
+      <li>Develop and validate C++ and Python Particle Flow algorithms in ldmx-sw that link tracker trajectories with calorimeter clusters in multi-body dark matter simulations.</li>
+      <li>Build automated Python analysis workflows (uproot, NumPy) to measure reconstruction efficiency, energy profiles and particle ID confusion matrices across signal mass regimes.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>Independent research and study</h3><span class="when">CFRCE</span></div>
+    <p class="sub">Center for Fundamental Research and Creative Education</p>
+    <ul>
+      <li>Working on higher curvature terms that allow quantum topology change without an infinite action barrier.</li>
+      <li>Studied Spiegel's <i>Vector Analysis</i>, Straumann's <i>General Relativity</i>, Visconti's <i>Introduction to Differential Geometry</i> and Nakahara's <i>Geometry, Topology and Physics</i>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="item">
+    <div class="row"><h3>University of California, Santa Barbara</h3><span class="when">Expected June 2030</span></div>
+    <p class="sub">B.S. Mathematics and B.S. Physics (double major)</p>
+    <ul><li>Society of Physics Students, ROTC, recreational tennis</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>Ashoka University, Lodha Genius Program</h3><span class="when">July 2025</span></div>
+    <p class="sub">Advanced physics program, about 4% acceptance</p>
+    <ul>
+      <li>Advanced Error Analysis in Systems and Machines</li>
+      <li>Experimental Classical Mechanics and Electromagnetism: 10 experiments with full lab reports and data processing</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>10x International School, Bengaluru</h3><span class="when">May 2026</span></div>
+    <p class="sub">International Baccalaureate Diploma</p>
+  </div>
+</section>
+
+
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="chips">
+    <li>Python</li><li>C++</li><li>NumPy</li><li>uproot</li><li>LaTeX</li><li>Git</li><li>Linux</li><li>HTML &amp; CSS</li>
+  </ul>
+</section>
+
+<footer>Bharat Ambati · bharatambati [at] ucsb [dot] edu</footer>
+</main>
+</body>
+</html>
